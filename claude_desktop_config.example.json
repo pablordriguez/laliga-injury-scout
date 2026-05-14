@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "laliga-injury-scout": {
+      "command": "python",
+      "args": ["C:\\Users\\RUTA\\AL\\PROYECTO\\src\\server.py"]
+    }
+  }
+}
